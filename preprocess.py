@@ -279,13 +279,17 @@ class OpenFOAMToGraphConverter:
     def _build_cell_graph(self, owner: np.ndarray, neighbour: np.ndarray) -> torch.Tensor:
         """セルベースのグラフのエッジを構築"""
         edges = []
+        n_cells = np.max(owner) + 1
         
         # Internal faces create edges between owner and neighbour cells
         for face_id in range(len(neighbour)):
             owner_cell = owner[face_id]
             neighbour_cell = neighbour[face_id]
-            edges.append([owner_cell, neighbour_cell])
-            edges.append([neighbour_cell, owner_cell])  # Bidirectional
+            
+            # Validate cell indices
+            if owner_cell < n_cells and neighbour_cell < n_cells:
+                edges.append([owner_cell, neighbour_cell])
+                edges.append([neighbour_cell, owner_cell])  # Bidirectional
         
         return torch.tensor(edges, dtype=torch.long).T
     
