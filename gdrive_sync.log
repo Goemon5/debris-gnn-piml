@@ -1,0 +1,196 @@
+2025-09-08 15:17:37,008 - INFO - processed_dataフォルダの監視を開始: /Users/takeuchidaiki/research/debris-gnn-piml/processed_data
+2025-09-08 15:17:37,009 - INFO - フォルダ監視が開始されました。Ctrl+Cで終了します。
+2025-09-08 15:26:00,995 - INFO - 新しいフォルダが作成されました: /Users/takeuchidaiki/research/debris-gnn-piml/processed_data/pattern_01_center
+2025-09-08 15:26:00,998 - INFO - フォルダが変更されました: /Users/takeuchidaiki/research/debris-gnn-piml/processed_data
+2025-09-08 15:26:00,998 - INFO - フォルダが変更されました: /Users/takeuchidaiki/research/debris-gnn-piml/processed_data/pattern_01_center
+2025-09-08 15:26:00,998 - INFO - フォルダが変更されました: /Users/takeuchidaiki/research/debris-gnn-piml/processed_data/pattern_01_center
+2025-09-08 15:26:00,998 - INFO - フォルダが変更されました: /Users/takeuchidaiki/research/debris-gnn-piml/processed_data/pattern_01_center
+2025-09-08 15:26:01,008 - INFO - フォルダが変更されました: /Users/takeuchidaiki/research/debris-gnn-piml/processed_data/pattern_01_center
+2025-09-08 15:26:01,008 - INFO - フォルダが変更されました: /Users/takeuchidaiki/research/debris-gnn-piml/processed_data/pattern_01_center
+2025-09-08 15:26:01,008 - INFO - フォルダが変更されました: /Users/takeuchidaiki/research/debris-gnn-piml/processed_data/pattern_01_center
+2025-09-08 15:26:06,003 - INFO - Google Driveに同期開始: /Users/takeuchidaiki/research/debris-gnn-piml/processed_data/pattern_01_center -> debris-gnn-piml/processed_data/pattern_01_center
+2025-09-08 15:26:06,053 - ERROR - 同期失敗: error: The subcommand 'upload' wasn't recognized
+
+Usage: gdrive <COMMAND>
+
+For more information try '--help'
+
+2025-09-08 15:26:11,055 - INFO - Google Driveに同期開始: /Users/takeuchidaiki/research/debris-gnn-piml/processed_data -> debris-gnn-piml/processed_data/.
+2025-09-08 15:26:11,071 - ERROR - 同期失敗: error: The subcommand 'upload' wasn't recognized
+
+Usage: gdrive <COMMAND>
+
+For more information try '--help'
+
+2025-09-08 15:26:16,076 - INFO - Google Driveに同期開始: /Users/takeuchidaiki/research/debris-gnn-piml/processed_data/pattern_01_center -> debris-gnn-piml/processed_data/pattern_01_center
+2025-09-08 15:26:16,089 - ERROR - 同期失敗: error: The subcommand 'upload' wasn't recognized
+
+Usage: gdrive <COMMAND>
+
+For more information try '--help'
+
+2025-09-08 15:26:21,094 - INFO - Google Driveに同期開始: /Users/takeuchidaiki/research/debris-gnn-piml/processed_data/pattern_01_center -> debris-gnn-piml/processed_data/pattern_01_center
+2025-09-08 15:26:21,106 - ERROR - 同期失敗: error: The subcommand 'upload' wasn't recognized
+
+Usage: gdrive <COMMAND>
+
+For more information try '--help'
+
+2025-09-08 15:26:26,110 - INFO - Google Driveに同期開始: /Users/takeuchidaiki/research/debris-gnn-piml/processed_data/pattern_01_center -> debris-gnn-piml/processed_data/pattern_01_center
+2025-09-08 15:26:26,122 - ERROR - 同期失敗: error: The subcommand 'upload' wasn't recognized
+
+Usage: gdrive <COMMAND>
+
+For more information try '--help'
+
+2025-09-08 15:26:31,117 - INFO - 新しいフォルダが作成されました: /Users/takeuchidaiki/research/debris-gnn-piml/processed_data/pattern_01_side
+2025-09-08 15:26:31,120 - INFO - フォルダが変更されました: /Users/takeuchidaiki/research/debris-gnn-piml/processed_data
+2025-09-08 15:26:31,120 - INFO - フォルダが変更されました: /Users/takeuchidaiki/research/debris-gnn-piml/processed_data/pattern_01_side
+2025-09-08 15:26:31,120 - INFO - フォルダが変更されました: /Users/takeuchidaiki/research/debris-gnn-piml/processed_data/pattern_01_side
+2025-09-08 15:26:31,120 - INFO - フォルダが変更されました: /Users/takeuchidaiki/research/debris-gnn-piml/processed_data/pattern_01_side
+2025-09-08 15:26:31,127 - INFO - Google Driveに同期開始: /Users/takeuchidaiki/research/debris-gnn-piml/processed_data/pattern_01_center -> debris-gnn-piml/processed_data/pattern_01_center
+2025-09-08 15:26:31,151 - ERROR - 同期失敗: error: The subcommand 'upload' wasn't recognized
+
+Usage: gdrive <COMMAND>
+
+For more information try '--help'
+
+2025-09-08 15:26:31,151 - INFO - フォルダが変更されました: /Users/takeuchidaiki/research/debris-gnn-piml/processed_data/pattern_01_side
+2025-09-08 15:26:31,151 - INFO - フォルダが変更されました: /Users/takeuchidaiki/research/debris-gnn-piml/processed_data/pattern_01_side
+2025-09-08 15:26:31,151 - INFO - フォルダが変更されました: /Users/takeuchidaiki/research/debris-gnn-piml/processed_data/pattern_01_side
+2025-09-08 15:26:36,156 - INFO - Google Driveに同期開始: /Users/takeuchidaiki/research/debris-gnn-piml/processed_data/pattern_01_center -> debris-gnn-piml/processed_data/pattern_01_center
+2025-09-08 15:26:36,168 - ERROR - 同期失敗: error: The subcommand 'upload' wasn't recognized
+
+Usage: gdrive <COMMAND>
+
+For more information try '--help'
+
+2025-09-08 15:26:41,173 - INFO - Google Driveに同期開始: /Users/takeuchidaiki/research/debris-gnn-piml/processed_data/pattern_01_center -> debris-gnn-piml/processed_data/pattern_01_center
+2025-09-08 15:26:41,184 - ERROR - 同期失敗: error: The subcommand 'upload' wasn't recognized
+
+Usage: gdrive <COMMAND>
+
+For more information try '--help'
+
+2025-09-08 15:26:46,186 - INFO - Google Driveに同期開始: /Users/takeuchidaiki/research/debris-gnn-piml/processed_data/pattern_01_side -> debris-gnn-piml/processed_data/pattern_01_side
+2025-09-08 15:26:46,205 - ERROR - 同期失敗: error: The subcommand 'upload' wasn't recognized
+
+Usage: gdrive <COMMAND>
+
+For more information try '--help'
+
+2025-09-08 15:26:51,210 - INFO - Google Driveに同期開始: /Users/takeuchidaiki/research/debris-gnn-piml/processed_data -> debris-gnn-piml/processed_data/.
+2025-09-08 15:26:51,221 - ERROR - 同期失敗: error: The subcommand 'upload' wasn't recognized
+
+Usage: gdrive <COMMAND>
+
+For more information try '--help'
+
+2025-09-08 15:26:55,759 - INFO - 新しいフォルダが作成されました: /Users/takeuchidaiki/research/debris-gnn-piml/processed_data/pattern_01_upwind
+2025-09-08 15:26:55,760 - INFO - フォルダが変更されました: /Users/takeuchidaiki/research/debris-gnn-piml/processed_data
+2025-09-08 15:26:55,760 - INFO - フォルダが変更されました: /Users/takeuchidaiki/research/debris-gnn-piml/processed_data/pattern_01_upwind
+2025-09-08 15:26:55,760 - INFO - フォルダが変更されました: /Users/takeuchidaiki/research/debris-gnn-piml/processed_data/pattern_01_upwind
+2025-09-08 15:26:55,761 - INFO - フォルダが変更されました: /Users/takeuchidaiki/research/debris-gnn-piml/processed_data/pattern_01_upwind
+2025-09-08 15:26:55,780 - INFO - フォルダが変更されました: /Users/takeuchidaiki/research/debris-gnn-piml/processed_data/pattern_01_upwind
+2025-09-08 15:26:55,780 - INFO - フォルダが変更されました: /Users/takeuchidaiki/research/debris-gnn-piml/processed_data/pattern_01_upwind
+2025-09-08 15:26:55,780 - INFO - フォルダが変更されました: /Users/takeuchidaiki/research/debris-gnn-piml/processed_data/pattern_01_upwind
+2025-09-08 15:26:56,226 - INFO - Google Driveに同期開始: /Users/takeuchidaiki/research/debris-gnn-piml/processed_data/pattern_01_side -> debris-gnn-piml/processed_data/pattern_01_side
+2025-09-08 15:26:56,237 - ERROR - 同期失敗: error: The subcommand 'upload' wasn't recognized
+
+Usage: gdrive <COMMAND>
+
+For more information try '--help'
+
+2025-09-08 15:27:01,243 - INFO - Google Driveに同期開始: /Users/takeuchidaiki/research/debris-gnn-piml/processed_data/pattern_01_side -> debris-gnn-piml/processed_data/pattern_01_side
+2025-09-08 15:27:01,258 - ERROR - 同期失敗: error: The subcommand 'upload' wasn't recognized
+
+Usage: gdrive <COMMAND>
+
+For more information try '--help'
+
+2025-09-08 15:27:06,259 - INFO - Google Driveに同期開始: /Users/takeuchidaiki/research/debris-gnn-piml/processed_data/pattern_01_side -> debris-gnn-piml/processed_data/pattern_01_side
+2025-09-08 15:27:06,273 - ERROR - 同期失敗: error: The subcommand 'upload' wasn't recognized
+
+Usage: gdrive <COMMAND>
+
+For more information try '--help'
+
+2025-09-08 15:27:11,276 - INFO - Google Driveに同期開始: /Users/takeuchidaiki/research/debris-gnn-piml/processed_data/pattern_01_side -> debris-gnn-piml/processed_data/pattern_01_side
+2025-09-08 15:27:11,293 - ERROR - 同期失敗: error: The subcommand 'upload' wasn't recognized
+
+Usage: gdrive <COMMAND>
+
+For more information try '--help'
+
+2025-09-08 15:27:16,298 - INFO - Google Driveに同期開始: /Users/takeuchidaiki/research/debris-gnn-piml/processed_data/pattern_01_side -> debris-gnn-piml/processed_data/pattern_01_side
+2025-09-08 15:27:16,307 - ERROR - 同期失敗: error: The subcommand 'upload' wasn't recognized
+
+Usage: gdrive <COMMAND>
+
+For more information try '--help'
+
+2025-09-08 15:27:21,308 - INFO - Google Driveに同期開始: /Users/takeuchidaiki/research/debris-gnn-piml/processed_data/pattern_01_side -> debris-gnn-piml/processed_data/pattern_01_side
+2025-09-08 15:27:21,329 - ERROR - 同期失敗: error: The subcommand 'upload' wasn't recognized
+
+Usage: gdrive <COMMAND>
+
+For more information try '--help'
+
+2025-09-08 15:27:26,334 - INFO - Google Driveに同期開始: /Users/takeuchidaiki/research/debris-gnn-piml/processed_data/pattern_01_upwind -> debris-gnn-piml/processed_data/pattern_01_upwind
+2025-09-08 15:27:26,354 - ERROR - 同期失敗: error: The subcommand 'upload' wasn't recognized
+
+Usage: gdrive <COMMAND>
+
+For more information try '--help'
+
+2025-09-08 15:27:31,356 - INFO - Google Driveに同期開始: /Users/takeuchidaiki/research/debris-gnn-piml/processed_data -> debris-gnn-piml/processed_data/.
+2025-09-08 15:27:31,379 - ERROR - 同期失敗: error: The subcommand 'upload' wasn't recognized
+
+Usage: gdrive <COMMAND>
+
+For more information try '--help'
+
+2025-09-08 15:27:36,384 - INFO - Google Driveに同期開始: /Users/takeuchidaiki/research/debris-gnn-piml/processed_data/pattern_01_upwind -> debris-gnn-piml/processed_data/pattern_01_upwind
+2025-09-08 15:27:36,408 - ERROR - 同期失敗: error: The subcommand 'upload' wasn't recognized
+
+Usage: gdrive <COMMAND>
+
+For more information try '--help'
+
+2025-09-08 15:27:41,413 - INFO - Google Driveに同期開始: /Users/takeuchidaiki/research/debris-gnn-piml/processed_data/pattern_01_upwind -> debris-gnn-piml/processed_data/pattern_01_upwind
+2025-09-08 15:27:41,427 - ERROR - 同期失敗: error: The subcommand 'upload' wasn't recognized
+
+Usage: gdrive <COMMAND>
+
+For more information try '--help'
+
+2025-09-08 15:27:46,433 - INFO - Google Driveに同期開始: /Users/takeuchidaiki/research/debris-gnn-piml/processed_data/pattern_01_upwind -> debris-gnn-piml/processed_data/pattern_01_upwind
+2025-09-08 15:27:46,459 - ERROR - 同期失敗: error: The subcommand 'upload' wasn't recognized
+
+Usage: gdrive <COMMAND>
+
+For more information try '--help'
+
+2025-09-08 15:27:51,465 - INFO - Google Driveに同期開始: /Users/takeuchidaiki/research/debris-gnn-piml/processed_data/pattern_01_upwind -> debris-gnn-piml/processed_data/pattern_01_upwind
+2025-09-08 15:27:51,491 - ERROR - 同期失敗: error: The subcommand 'upload' wasn't recognized
+
+Usage: gdrive <COMMAND>
+
+For more information try '--help'
+
+2025-09-08 15:27:56,496 - INFO - Google Driveに同期開始: /Users/takeuchidaiki/research/debris-gnn-piml/processed_data/pattern_01_upwind -> debris-gnn-piml/processed_data/pattern_01_upwind
+2025-09-08 15:27:56,525 - ERROR - 同期失敗: error: The subcommand 'upload' wasn't recognized
+
+Usage: gdrive <COMMAND>
+
+For more information try '--help'
+
+2025-09-08 15:28:01,528 - INFO - Google Driveに同期開始: /Users/takeuchidaiki/research/debris-gnn-piml/processed_data/pattern_01_upwind -> debris-gnn-piml/processed_data/pattern_01_upwind
+2025-09-08 15:28:01,548 - ERROR - 同期失敗: error: The subcommand 'upload' wasn't recognized
+
+Usage: gdrive <COMMAND>
+
+For more information try '--help'
+
+2025-09-08 15:30:40,350 - INFO - 監視を終了しています...
+2025-09-08 15:30:40,354 - INFO - 監視が終了しました。

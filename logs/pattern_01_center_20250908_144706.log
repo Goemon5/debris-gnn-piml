@@ -1,0 +1,17 @@
+2025-09-08 14:47:08 - INFO - Processing case: pattern_01_center
+2025-09-08 14:47:08 - INFO - Using timestep: 5
+2025-09-08 14:47:08 - INFO - Loading workspace mesh from: /Users/takeuchidaiki/research/debris-gnn-piml/workspace_10000.vtk
+2025-09-08 14:47:08 - WARNING - U field size 96305 doesn't match mesh points 431335
+2025-09-08 14:47:09 - WARNING - phi field size 293152 doesn't match mesh points 431335
+2025-09-08 14:47:09 - WARNING - T field size 96305 doesn't match mesh points 431335
+2025-09-08 14:47:09 - INFO - Loaded mesh with 431335 points and 866351 cells
+2025-09-08 14:49:00 - INFO - Extracted 431335 nodes and 4549739 edges
+2025-09-08 14:49:01 - WARNING - Concentration field 'C'/'phi'/'T' not found or size mismatch, using zeros
+2025-09-08 14:49:01 - INFO - Extracted fields - Velocity: (866351, 3), Pressure: (866351, 1), Concentration: (866351, 1)
+2025-09-08 14:49:02 - INFO - Saved all arrays to processed_data/pattern_01_center
+2025-09-08 14:49:02 - INFO -   velocity_field.npy: 9.91 MB
+2025-09-08 14:49:02 - INFO -   nodes.npy: 16.45 MB
+2025-09-08 14:49:02 - INFO -   edges.npy: 69.42 MB
+2025-09-08 14:49:02 - INFO -   pressure_field.npy: 3.30 MB
+2025-09-08 14:49:02 - INFO -   concentration_target.npy: 6.61 MB
+2025-09-08 14:49:02 - INFO - Successfully processed pattern_01_center
